@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cluster — Project Map</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+  body{margin:0;}
+  .cluster-map-page{position:relative;height:560px;}
+  #clusterMap{height:100%;width:100%;background:#cfd8dc;}
+  .cluster-legend{
+    position:absolute;top:14px;left:14px;z-index:800;
+    background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);
+    padding:14px 16px;font-size:12px;max-width:230px;
+  }
+  .cluster-legend h4{margin:0 0 8px;font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--navy-2);}
+  .cluster-legend .leg-row{display:flex;align-items:center;gap:8px;margin-bottom:5px;color:var(--ink-soft);}
+  .cluster-legend .leg-row svg{flex-shrink:0;}
+  .cluster-legend .leg-divider{border:none;border-top:1px solid var(--line);margin:9px 0;}
+  .cluster-legend .leg-line{width:22px;height:4px;background:#5B9BD5;border-radius:2px;flex-shrink:0;}
+  .cluster-legend .leg-line-dashed{width:20px;height:20px;border-radius:50%;border:1.6px dashed var(--ink-soft);flex-shrink:0;}
+  .project-icon{filter:drop-shadow(0 1px 2px rgba(0,0,0,0.25));}
+</style>
+</head>
+<body>
+
+<div class="topnav">
+  <a class="brand" href="index.html">
+    <span class="dotmark"><span></span><span></span><span></span></span>
+    Abidjan–Lagos Corridor
+  </a>
+  <nav>
+    <a href="index.html">Interactive Map</a>
+    <a href="regional.html">Regional Maps</a>
+    <a href="country.html?c=cote-divoire">Côte d'Ivoire</a>
+    <a href="country.html?c=ghana">Ghana</a>
+    <a href="country.html?c=togo">Togo</a>
+    <a href="country.html?c=benin">Benin</a>
+    <a href="country.html?c=nigeria">Nigeria</a>
+  </nav>
+</div>
+
+<div class="pagehead">
+  <div class="section-eyebrow"><span class="dotrow small"><span></span><span></span><span></span></span> Cluster project map</div>
+  <h1 id="clusterTitle">Loading cluster…</h1>
+  <p id="clusterMeta"></p>
+</div>
+
+<div class="wrap" style="padding-top:24px;">
+  <a class="back-link" href="index.html">← Back to corridor map</a>
+
+  <div class="cluster-map-page" style="border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);">
+    <div id="clusterMap"></div>
+    <div class="cluster-legend">
+      <h4>Project category</h4>
+      <div class="leg-row"><svg width="14" height="14"><rect width="14" height="14" fill="#1B6E6B"/></svg> Economic Anchor</div>
+      <div class="leg-row"><svg width="14" height="14"><rect width="14" height="14" fill="#8FC1E3"/></svg> Strategic Infrastructure</div>
+      <div class="leg-row"><svg width="14" height="14"><rect width="14" height="14" fill="#E8C547"/></svg> Infrastructure Densification (IDP)</div>
+      <hr class="leg-divider">
+      <h4>Project sector</h4>
+      <div class="leg-row" id="legSector"></div>
+      <hr class="leg-divider">
+      <div class="leg-row"><div class="leg-line-dashed"></div> Linear project (route not mapped — shown at reference point)</div>
+      <hr class="leg-divider">
+      <div class="leg-row"><div style="width:20px;height:3px;background:#B5402E;border-radius:2px;"></div> Abidjan–Lagos Highway</div>
+      <div class="leg-row"><div style="width:20px;height:12px;border:1.5px dashed #9C8F73;border-radius:2px;"></div> Expanded catchment area</div>
+      <p style="font-size:10.5px;color:var(--ink-soft);margin:9px 0 0;line-height:1.4;">Project locations shown are approximate, not exact.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:30px;">Projects in this cluster</h3>
+  <table class="info-table" id="projectTable"></table>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/symbology.js"></script>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const clusterId = parseInt(params.get('id'), 10);
+
+  const map = L.map('clusterMap', { zoomControl: true });
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    maxZoom: 19
+  }).addTo(map);
+
+  // ---------- Static reference layers: catchment area + highway (kept below project markers) ----------
+  let catchmentLayer = null;
+  let corridorLayer = null;
+  function reorderLayers(){
+    if (corridorLayer) corridorLayer.bringToBack();
+    if (catchmentLayer) catchmentLayer.bringToBack();
+  }
+
+  fetch('assets/catchment.geojson')
+    .then(r => r.ok ? r.json() : Promise.reject(new Error(`Server responded ${r.status}`)))
+    .then(data => {
+      catchmentLayer = L.geoJSON(data, {
+        style: { color: '#9C8F73', weight: 1.5, dashArray: '6,5', fill: true, fillColor: '#9C8F73', fillOpacity: 0.06 }
+      }).addTo(map);
+      reorderLayers();
+    })
+    .catch(err => console.error('Failed to load assets/catchment.geojson:', err));
+
+  fetch('assets/corridor.geojson')
+    .then(r => r.ok ? r.json() : Promise.reject(new Error(`Server responded ${r.status}`)))
+    .then(data => {
+      corridorLayer = L.geoJSON(data, {
+        style: { color: '#B5402E', weight: 2.5, opacity: 0.9 }
+      }).addTo(map);
+      reorderLayers();
+    })
+    .catch(err => console.error('Failed to load assets/corridor.geojson:', err));
+
+  // Build sector legend from shared symbology module
+  const legSector = document.getElementById('legSector');
+  legSector.outerHTML = SECTOR_ORDER.map(s => `
+    <div class="leg-row">${sectorShapeSVG(s, '#8A8F98').replace('width="22" height="22"','width="14" height="14"')} ${s}</div>
+  `).join('');
+
+  fetch('assets/projects.geojson')
+    .then(r => {
+      if (!r.ok) throw new Error(`Server responded ${r.status} for assets/projects.geojson`);
+      return r.json();
+    })
+    .then(data => {
+      const features = data.features.filter(f => f.properties.cluster_id === clusterId);
+
+      if (features.length === 0) {
+        document.getElementById('clusterTitle').textContent = 'No projects found for this cluster';
+        map.setView([6.5, 3.5], 6);
+        return;
+      }
+
+      const country = features[0].properties.country;
+      const clusterName = features[0].properties.cluster_name || '';
+      document.title = `Cluster ${clusterId}${clusterName ? ' — ' + clusterName : ''}`;
+      document.getElementById('clusterTitle').textContent = `Cluster ${clusterId}${clusterName ? ': ' + clusterName : ''}`;
+      document.getElementById('clusterMeta').textContent = `${country} · ${features.length} project${features.length===1?'':'s'}`;
+
+      const fc = { type: 'FeatureCollection', features };
+      const layer = L.geoJSON(fc, {
+        pointToLayer: (feature, latlng) => L.marker(latlng, {
+          icon: makeProjectIcon(feature.properties.category, feature.properties.sector, feature.properties.geometry_intent === 'Line')
+        }),
+        style: (feature) => feature.geometry.type === 'LineString' ? lineStyle() : {},
+        onEachFeature: (feature, lyr) => {
+          const p = feature.properties;
+          const lineTag = p.geometry_intent === 'Line' ? '<div class="p-flaw" style="background:#EDEEF0;color:var(--ink-soft);">Linear project · reference point</div>' : '';
+          const noteLine = p.note ? `<div class="p-summary">${p.note}</div>` : '';
+          lyr.bindTooltip(`
+            <div class="popup-card">
+              ${lineTag}
+              <div class="p-title">${p.name}</div>
+              <div class="p-meta">${p.category} · ${p.sector}</div>
+              ${noteLine}
+            </div>
+          `, { direction: 'top', sticky: true });
+        }
+      }).addTo(map);
+
+      map.fitBounds(layer.getBounds(), { padding: [30,30] });
+      reorderLayers();
+
+      document.getElementById('projectTable').innerHTML = features.map(f => {
+        const p = f.properties;
+        const noteRow = p.note ? `<div style="margin-top:3px;color:var(--ink-soft);font-size:12px;"><em>Note: ${p.note}</em></div>` : '';
+        return `
+          <tr>
+            <th>${p.name}</th>
+            <td>
+              ${p.category} · ${p.sector}${p.geometry_intent === 'Line' ? ' · Linear (point-referenced)' : ''}
+              ${noteRow}
+            </td>
+          </tr>
+        `;
+      }).join('');
+    })
+    .catch(err => {
+      console.error('Failed to load assets/projects.geojson:', err);
+      document.getElementById('clusterTitle').textContent = 'Couldn\'t load project data';
+      document.getElementById('clusterMeta').innerHTML = `${err.message} — open DevTools (F12) → Console for details. Check that the <code>assets</code> folder was uploaded alongside this page.`;
+    });
+</script>
+
+</body>
+</html>

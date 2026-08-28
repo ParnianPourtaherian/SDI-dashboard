@@ -1,0 +1,555 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.162963091865307,
+          5.664034753547519
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "name": "Cluster 1: Nigeria Gas",
+        "cluster_name": "Nigeria Gas",
+        "country": "Nigeria",
+        "category": "Strategic Infrastructure",
+        "sector": "Oil & Gas",
+        "num_projects": 3,
+        "fatal_flaw": false,
+        "summary": "3 projects across this cluster (1 Economic Anchor, 2 Strategic Infrastructure).",
+        "pim_link": "cluster.html?id=1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8672452597424685,
+          6.503039027164817
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "name": "Cluster 2: Lekki",
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "num_projects": 21,
+        "fatal_flaw": false,
+        "summary": "21 projects across this cluster (5 Economic Anchor, 15 Strategic Infrastructure, 1 Infrastructure Densification (IDP)).",
+        "pim_link": "cluster.html?id=2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.0202617250000685,
+          6.433503790000032
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "name": "Cluster 3: Lagos",
+        "cluster_name": "Lagos",
+        "country": "Nigeria",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "num_projects": 1,
+        "fatal_flaw": false,
+        "summary": "1 projects across this cluster (1 Economic Anchor).",
+        "pim_link": "cluster.html?id=3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.643525369083846,
+          6.846196044573951
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "name": "Cluster 4: Remo",
+        "cluster_name": "Remo",
+        "country": "Nigeria",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "num_projects": 1,
+        "fatal_flaw": false,
+        "summary": "1 projects across this cluster (1 Economic Anchor).",
+        "pim_link": "cluster.html?id=4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.242820851000033,
+          4.3175429900000495
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "name": "Cluster 5: Brass Island",
+        "cluster_name": "Brass Island",
+        "country": "Nigeria",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "num_projects": 1,
+        "fatal_flaw": false,
+        "summary": "1 projects across this cluster (1 Economic Anchor).",
+        "pim_link": "cluster.html?id=5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6495836543277544,
+          7.737826830359223
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "name": "Cluster 6: Kogi",
+        "cluster_name": "Kogi",
+        "country": "Nigeria",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "num_projects": 2,
+        "fatal_flaw": false,
+        "summary": "2 projects across this cluster (2 Economic Anchor).",
+        "pim_link": "cluster.html?id=6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.6298887449319945,
+          4.6444408247290365
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "name": "Cluster 7: Aluminum",
+        "cluster_name": "Aluminum",
+        "country": "Nigeria",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "num_projects": 2,
+        "fatal_flaw": false,
+        "summary": "2 projects across this cluster (2 Economic Anchor).",
+        "pim_link": "cluster.html?id=7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.335016778851493,
+          8.17680993676849
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "name": "Cluster 8: Automotive",
+        "cluster_name": "Automotive",
+        "country": "Nigeria",
+        "category": "Economic Anchor",
+        "sector": "Automotive",
+        "num_projects": 3,
+        "fatal_flaw": false,
+        "summary": "3 projects across this cluster (3 Economic Anchor).",
+        "pim_link": "cluster.html?id=8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.36477745134522,
+          7.375966059911022
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "name": "Cluster 9: Glo-Djibgb\u00e9",
+        "cluster_name": "Glo-Djibgb\u00e9",
+        "country": "Benin",
+        "category": "Economic Anchor",
+        "sector": "Transport",
+        "num_projects": 5,
+        "fatal_flaw": false,
+        "summary": "5 projects across this cluster (3 Economic Anchor, 2 Strategic Infrastructure).",
+        "pim_link": "cluster.html?id=9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2778539215895566,
+          7.6862291175271515
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "name": "Cluster 10: Tourism",
+        "cluster_name": "Tourism",
+        "country": "Benin",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "num_projects": 9,
+        "fatal_flaw": false,
+        "summary": "9 projects across this cluster (1 Strategic Infrastructure, 8 Economic Anchor).",
+        "pim_link": "cluster.html?id=10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4120780698054185,
+          6.34424841908962
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "name": "Cluster 11: Oil and Gas",
+        "cluster_name": "Oil and Gas",
+        "country": "Benin",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "num_projects": 2,
+        "fatal_flaw": false,
+        "summary": "2 projects across this cluster (2 Economic Anchor).",
+        "pim_link": "cluster.html?id=11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2241640325961873,
+          6.59307517205155
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "name": "Cluster 12: Fertilizer",
+        "cluster_name": "Fertilizer",
+        "country": "Togo",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "num_projects": 3,
+        "fatal_flaw": false,
+        "summary": "3 projects across this cluster (1 Economic Anchor, 2 Strategic Infrastructure).",
+        "pim_link": "cluster.html?id=12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2014558894871519,
+          6.330675822699436
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "name": "Cluster 13: Ad\u00e9tikop\u00e9",
+        "cluster_name": "Ad\u00e9tikop\u00e9",
+        "country": "Togo",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "num_projects": 2,
+        "fatal_flaw": false,
+        "summary": "2 projects across this cluster (1 Economic Anchor, 1 Strategic Infrastructure).",
+        "pim_link": "cluster.html?id=13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6122291841203484,
+          4.733137572584138
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "name": "Cluster 14: Takoradi Oil and Gas",
+        "cluster_name": "Takoradi Oil and Gas",
+        "country": "Ghana",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "num_projects": 8,
+        "fatal_flaw": false,
+        "summary": "8 projects across this cluster (5 Economic Anchor, 2 Strategic Infrastructure, 1 Infrastructure Densification (IDP)).",
+        "pim_link": "cluster.html?id=14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.060937557047678025,
+          5.683368924252296
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "name": "Cluster 15: Tema",
+        "cluster_name": "Tema",
+        "country": "Ghana",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "num_projects": 3,
+        "fatal_flaw": false,
+        "summary": "3 projects across this cluster (2 Economic Anchor, 1 Infrastructure Densification (IDP)).",
+        "pim_link": "cluster.html?id=15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.781141314157251,
+          4.919590482943745
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "name": "Cluster 17: Takoradi",
+        "cluster_name": "Takoradi",
+        "country": "Ghana",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "num_projects": 3,
+        "fatal_flaw": false,
+        "summary": "3 projects across this cluster (2 Economic Anchor, 1 Strategic Infrastructure).",
+        "pim_link": "cluster.html?id=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8841876562499635,
+          6.5452406880000495
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "name": "Cluster 18: Greater Kumasi Industrial City",
+        "cluster_name": "Greater Kumasi Industrial City",
+        "country": "Ghana",
+        "category": "Economic Anchor",
+        "sector": "ICT",
+        "num_projects": 4,
+        "fatal_flaw": false,
+        "summary": "4 projects across this cluster (3 Economic Anchor, 1 Strategic Infrastructure).",
+        "pim_link": "cluster.html?id=18"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.03359126020005761,
+          5.642717722600059
+        ]
+      },
+      "properties": {
+        "id": 19,
+        "name": "Cluster 19: Tema Oil and Gas",
+        "cluster_name": "Tema Oil and Gas",
+        "country": "Ghana",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "num_projects": 5,
+        "fatal_flaw": false,
+        "summary": "5 projects across this cluster (3 Economic Anchor, 2 Strategic Infrastructure).",
+        "pim_link": "cluster.html?id=19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.27847212063398996,
+          7.017744386728626
+        ]
+      },
+      "properties": {
+        "id": 20,
+        "name": "Cluster 20: Iron",
+        "cluster_name": "Iron",
+        "country": "Ghana",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "num_projects": 4,
+        "fatal_flaw": false,
+        "summary": "4 projects across this cluster (3 Economic Anchor, 1 Strategic Infrastructure).",
+        "pim_link": "cluster.html?id=20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2470073624888303,
+          6.150096911945239
+        ]
+      },
+      "properties": {
+        "id": 21,
+        "name": "Cluster 21: Bauxite/Aluminim",
+        "cluster_name": "Bauxite/Aluminim",
+        "country": "Ghana",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "num_projects": 4,
+        "fatal_flaw": false,
+        "summary": "4 projects across this cluster (4 Economic Anchor).",
+        "pim_link": "cluster.html?id=21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9387530532970225,
+          5.083654894648155
+        ]
+      },
+      "properties": {
+        "id": 22,
+        "name": "Cluster 22: Oil and Gas",
+        "cluster_name": "Oil and Gas",
+        "country": "Cote d'Ivoire",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "num_projects": 6,
+        "fatal_flaw": false,
+        "summary": "6 projects across this cluster (4 Economic Anchor, 2 Strategic Infrastructure).",
+        "pim_link": "cluster.html?id=22"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.307521363050035,
+          6.689239683639527
+        ]
+      },
+      "properties": {
+        "id": 23,
+        "name": "Cluster 23: Iron",
+        "cluster_name": "Iron",
+        "country": "Cote d'Ivoire",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "num_projects": 3,
+        "fatal_flaw": true,
+        "summary": "3 projects across this cluster (2 Economic Anchor, 1 Strategic Infrastructure).",
+        "pim_link": "cluster.html?id=23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.46229342264807,
+          8.455752817629474
+        ]
+      },
+      "properties": {
+        "id": 24,
+        "name": "Cluster 24: Manganese",
+        "cluster_name": "Manganese",
+        "country": "Cote d'Ivoire",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "num_projects": 2,
+        "fatal_flaw": true,
+        "summary": "2 projects across this cluster (1 Economic Anchor, 1 Strategic Infrastructure).",
+        "pim_link": "cluster.html?id=24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.06636050859059,
+          5.349572799490295
+        ]
+      },
+      "properties": {
+        "id": 25,
+        "name": "Cluster 25: Abidjan",
+        "cluster_name": "Abidjan",
+        "country": "Cote d'Ivoire",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "num_projects": 4,
+        "fatal_flaw": false,
+        "summary": "4 projects across this cluster (2 Economic Anchor, 2 Strategic Infrastructure).",
+        "pim_link": "cluster.html?id=25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.943949456763929,
+          6.088772035048088
+        ]
+      },
+      "properties": {
+        "id": 26,
+        "name": "Cluster 26: Tourism",
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "num_projects": 19,
+        "fatal_flaw": false,
+        "summary": "19 projects across this cluster (19 Economic Anchor).",
+        "pim_link": "cluster.html?id=26"
+      }
+    }
+  ]
+}

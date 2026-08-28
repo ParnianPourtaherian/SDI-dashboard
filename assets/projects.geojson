@@ -1,0 +1,2525 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.159604965000028,
+          4.413803195000071
+        ]
+      },
+      "properties": {
+        "name": "NLNG Trains 5 and 6",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 1,
+        "cluster_name": "Nigeria Gas",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.73418601955185,
+          6.730646393941465
+        ]
+      },
+      "properties": {
+        "name": "Escravos-Lagos Gas Pipeline Enhancement",
+        "category": "Strategic Infrastructure",
+        "sector": "Oil & Gas",
+        "cluster_id": 1,
+        "cluster_name": "Nigeria Gas",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.5950982910440406,
+          5.847654671701021
+        ]
+      },
+      "properties": {
+        "name": "West African Gas Pipeline Enhancement",
+        "category": "Strategic Infrastructure",
+        "sector": "Oil & Gas",
+        "cluster_id": 1,
+        "cluster_name": "Nigeria Gas",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.990734663000069,
+          6.441473281000071
+        ]
+      },
+      "properties": {
+        "name": "Dangote Oil Refinery",
+        "category": "Economic Anchor",
+        "sector": "Power",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.00081743800007,
+          6.468525713000076
+        ]
+      },
+      "properties": {
+        "name": "Dangote Captive 570MW Power Plant (Oil Refinery)",
+        "category": "Strategic Infrastructure",
+        "sector": "Oil & Gas",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.048538925000059,
+          6.441872291000038
+        ]
+      },
+      "properties": {
+        "name": "Dangote Fertilizer Plant",
+        "category": "Economic Anchor",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.044909508000046,
+          6.4381392490000735
+        ]
+      },
+      "properties": {
+        "name": "Dangote Captive 120MW Power Plant (Fertilizer Plant)",
+        "category": "Strategic Infrastructure",
+        "sector": "Oil & Gas",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.994855975000064,
+          6.479852813000036
+        ]
+      },
+      "properties": {
+        "name": "Dangote Methanol & Plastics Plant",
+        "category": "Economic Anchor",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.044369031000031,
+          6.439803035000068
+        ]
+      },
+      "properties": {
+        "name": "Dangote Additional Specialised Fertilizer Plants",
+        "category": "Economic Anchor",
+        "sector": "Fertilizer",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.990440926000076,
+          6.429132624000033
+        ]
+      },
+      "properties": {
+        "name": "Dangote Oil Jetty",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.9926865100000555,
+          6.428107357000044
+        ]
+      },
+      "properties": {
+        "name": "Dangote Fertilizer Jetty",
+        "category": "Strategic Infrastructure",
+        "sector": "Power",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.9587677980000535,
+          6.436672004000059
+        ]
+      },
+      "properties": {
+        "name": "Lekki Free Trade Zone & Deep Sea Port",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.0202617250000685,
+          6.433503790000032
+        ]
+      },
+      "properties": {
+        "name": "Lagos Free Zone",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 3,
+        "cluster_name": "Lagos",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.643525369083846,
+          6.846196044573951
+        ]
+      },
+      "properties": {
+        "name": "Olokola Free Zone (Remo Economic Industrial Cluster)",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 4,
+        "cluster_name": "Remo",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.242820851000033,
+          4.3175429900000495
+        ]
+      },
+      "properties": {
+        "name": "Brass Island Methanol Project",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 5,
+        "cluster_name": "Brass Island",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6325435240000274,
+          7.558477035000067
+        ]
+      },
+      "properties": {
+        "name": "Ajaokuta Steel Complex (including NIOMCO)",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 6,
+        "cluster_name": "Kogi",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.582029768000041,
+          4.573840910000058
+        ]
+      },
+      "properties": {
+        "name": "Aluminium Smelter Company of Nigeria (ALSON) Free Zone",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 7,
+        "cluster_name": "Aluminum",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.5051821440000595,
+          6.418139896000071
+        ]
+      },
+      "properties": {
+        "name": "Lekki Deep-Sea Port",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.295093494412914,
+          6.618036101881023
+        ]
+      },
+      "properties": {
+        "name": "Glo-Djigbé Industrial Zone Roll-Out",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 9,
+        "cluster_name": "Glo-Djibgbé",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2595215230000463,
+          6.611659187000043
+        ]
+      },
+      "properties": {
+        "name": "Glo-Djigbé Captive Power Plant & Expansion",
+        "category": "Strategic Infrastructure",
+        "sector": "Power",
+        "cluster_id": 9,
+        "cluster_name": "Glo-Djibgbé",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3832969250000247,
+          6.356324248000021
+        ]
+      },
+      "properties": {
+        "name": "Cotonou Airport Expansion",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 10,
+        "cluster_name": "Tourism",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2076447119742721,
+          6.33810410739884
+        ]
+      },
+      "properties": {
+        "name": "Adétikopé Industrial Zone",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 13,
+        "cluster_name": "Adétikopé",
+        "country": "Togo",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.1952670670000316,
+          6.323247538000032
+        ]
+      },
+      "properties": {
+        "name": "Adétikopé 390MW Captive Power Plant & Expansion",
+        "category": "Strategic Infrastructure",
+        "sector": "Power",
+        "cluster_id": 13,
+        "cluster_name": "Adétikopé",
+        "country": "Togo",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2474575997884458,
+          6.130992300154542
+        ]
+      },
+      "properties": {
+        "name": "Urea & Ammonia Fertilizer Plant (& Carbonated Phosphates)",
+        "category": "Economic Anchor",
+        "sector": "Fertilizer",
+        "cluster_id": 12,
+        "cluster_name": "Fertilizer",
+        "country": "Togo",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.277188911000053,
+          6.141355976000057
+        ]
+      },
+      "properties": {
+        "name": "Lome Port Expansion",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 12,
+        "cluster_name": "Fertilizer",
+        "country": "Togo",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.147845587000063,
+          7.506877240000051
+        ]
+      },
+      "properties": {
+        "name": "Lome-Blitta Railway Rehabilitation",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 12,
+        "cluster_name": "Fertilizer",
+        "country": "Togo",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9003811077830735,
+          4.539790288447282
+        ]
+      },
+      "properties": {
+        "name": "Offshore Oil Ghana Expansion",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 14,
+        "cluster_name": "Takoradi Oil and Gas",
+        "country": "Ghana",
+        "note": "Jubilee Field",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9708150259999684,
+          4.502639800000054
+        ]
+      },
+      "properties": {
+        "name": "Offshore Oil Ghana Expansion",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 14,
+        "cluster_name": "Takoradi Oil and Gas",
+        "country": "Ghana",
+        "note": "TEN Field",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8329335299999343,
+          4.474200083000028
+        ]
+      },
+      "properties": {
+        "name": "Offshore Oil Ghana Expansion",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 14,
+        "cluster_name": "Takoradi Oil and Gas",
+        "country": "Ghana",
+        "note": "OCTP Field",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9160536439999305,
+          4.492160438000042
+        ]
+      },
+      "properties": {
+        "name": "Offshore Gas Ghana Expansion",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 14,
+        "cluster_name": "Takoradi Oil and Gas",
+        "country": "Ghana",
+        "note": "Jubilee Field",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.325046957999973,
+          4.958026806000021
+        ]
+      },
+      "properties": {
+        "name": "GNPC CPF Refinery",
+        "category": "Strategic Infrastructure",
+        "sector": "Oil & Gas",
+        "cluster_id": 14,
+        "cluster_name": "Takoradi Oil and Gas",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.325046957999973,
+          4.958026806000021
+        ]
+      },
+      "properties": {
+        "name": "GNPC CPF & Atuabo-Aboadze Pipeline (Expansion)",
+        "category": "Strategic Infrastructure",
+        "sector": "Oil & Gas",
+        "cluster_id": 14,
+        "cluster_name": "Takoradi Oil and Gas",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.881780499999934,
+          5.051866355000072
+        ]
+      },
+      "properties": {
+        "name": "Petroleum Hub",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 14,
+        "cluster_name": "Takoradi Oil and Gas",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.01660773300005758,
+          5.689790756000036
+        ]
+      },
+      "properties": {
+        "name": "Tema Free Zone",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 15,
+        "cluster_name": "Tema",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.07102041500002088,
+          6.4184753130000445
+        ]
+      },
+      "properties": {
+        "name": "Ashanti Technology Park",
+        "category": "Economic Anchor",
+        "sector": "ICT",
+        "cluster_id": 18,
+        "cluster_name": "Greater Kumasi Industrial City",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7798560139445732,
+          4.872546466128778
+        ]
+      },
+      "properties": {
+        "name": "Sekondi Export Processing Zone",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 17,
+        "cluster_name": "Takoradi",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8586448000000189,
+          4.939246099999979
+        ]
+      },
+      "properties": {
+        "name": "Yabiw/Sharma Export Processing Zone",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 17,
+        "cluster_name": "Takoradi",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4156979999999635,
+          6.67367500000006
+        ]
+      },
+      "properties": {
+        "name": "Kumasi Industrial City Project",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 18,
+        "cluster_name": "Greater Kumasi Industrial City",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5653199039999777,
+          6.403507608000041
+        ]
+      },
+      "properties": {
+        "name": "Tema-Kumasi Railway Rehabilitation (Western Corridor)",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 18,
+        "cluster_name": "Greater Kumasi Industrial City",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.006863913000074717,
+          5.66978417100006
+        ]
+      },
+      "properties": {
+        "name": "Tema Oil Refinery Upgrade",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 19,
+        "cluster_name": "Tema Oil and Gas",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.016418371000042953,
+          5.659960431000059
+        ]
+      },
+      "properties": {
+        "name": "Sentuo Oil Refinery",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 19,
+        "cluster_name": "Tema Oil and Gas",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.11758200700006682,
+          5.585802040000033
+        ]
+      },
+      "properties": {
+        "name": "Tema LNG Import Terminal",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 19,
+        "cluster_name": "Tema Oil and Gas",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6267531359999339,
+          6.685304831000053
+        ]
+      },
+      "properties": {
+        "name": "Ghana Automotive Cluster",
+        "category": "Economic Anchor",
+        "sector": "Automotive",
+        "cluster_id": 18,
+        "cluster_name": "Greater Kumasi Industrial City",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.4840122870000414,
+          9.159283727000059
+        ]
+      },
+      "properties": {
+        "name": "Sheini Mine Development",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 20,
+        "cluster_name": "Iron",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.22746757510422325,
+          7.4262251713201985
+        ]
+      },
+      "properties": {
+        "name": "Sheini-Tema Multi-Modal Transport Project (+Togo-Link Project)",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 20,
+        "cluster_name": "Iron",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.285427598999945,
+          6.231421347000037
+        ]
+      },
+      "properties": {
+        "name": "Awaso Bauxite Mine Expansion and Refinery",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 21,
+        "cluster_name": "Bauxite/Aluminim",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1580199717142783,
+          6.520539597935108
+        ]
+      },
+      "properties": {
+        "name": "Nyinahin-Mpasaaso Mining Sites",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 21,
+        "cluster_name": "Bauxite/Aluminim",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.020963943000026575,
+          5.671053628000038
+        ]
+      },
+      "properties": {
+        "name": "VALCO Aluminum Smelter Upgrade and Expansion",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 21,
+        "cluster_name": "Bauxite/Aluminim",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.016537954000057198,
+          5.633931113000074
+        ]
+      },
+      "properties": {
+        "name": "Tema Port Enhancement Project",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 19,
+        "cluster_name": "Tema Oil and Gas",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.01055405600004633,
+          5.664110858000072
+        ]
+      },
+      "properties": {
+        "name": "Tema Port-City-Region Interface (Roads & Truck Terminals)",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 19,
+        "cluster_name": "Tema Oil and Gas",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7049231285271607,
+          4.946978882702478
+        ]
+      },
+      "properties": {
+        "name": "Takoradi Port Expansion Project",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 17,
+        "cluster_name": "Takoradi",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0279956171079006,
+          4.860478931554344
+        ]
+      },
+      "properties": {
+        "name": "Offshore Oil FPSO Firense Upgrade",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 22,
+        "cluster_name": "Oil and Gas",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9963136186743964,
+          4.860375045334469
+        ]
+      },
+      "properties": {
+        "name": "Offshore Gas FPSO Firense Upgrade",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 22,
+        "cluster_name": "Oil and Gas",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0090014609999685,
+          5.044552090000025
+        ]
+      },
+      "properties": {
+        "name": "Gas Pipeline: FPSO Firense-Onshore CPF",
+        "category": "Strategic Infrastructure",
+        "sector": "Oil & Gas",
+        "cluster_id": 22,
+        "cluster_name": "Oil and Gas",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.590944825999941,
+          5.207419805000029
+        ]
+      },
+      "properties": {
+        "name": "Gas Pipeline: Abatta-Assinie",
+        "category": "Strategic Infrastructure",
+        "sector": "Oil & Gas",
+        "cluster_id": 22,
+        "cluster_name": "Oil and Gas",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0145390149999685,
+          5.265688417000035
+        ]
+      },
+      "properties": {
+        "name": "SMB Abidjan Bitumen Refinery Expansion",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 22,
+        "cluster_name": "Oil and Gas",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.4880840899999725,
+          7.011068847000047
+        ]
+      },
+      "properties": {
+        "name": "Iron Ore Exploration Projects",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 23,
+        "cluster_name": "Iron",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.52404808585529,
+          6.960146284083054
+        ]
+      },
+      "properties": {
+        "name": "Iron Ore Mine Development",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 23,
+        "cluster_name": "Iron",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.910431913294842,
+          6.096503919835479
+        ]
+      },
+      "properties": {
+        "name": "Iron Ore Railway Network",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 23,
+        "cluster_name": "Iron",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.480260545296135,
+          9.48837943525895
+        ]
+      },
+      "properties": {
+        "name": "Manganese Mine Development",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 24,
+        "cluster_name": "Manganese",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.444326300000005,
+          7.423126199999996
+        ]
+      },
+      "properties": {
+        "name": "Manganese Railway Development",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 24,
+        "cluster_name": "Manganese",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.091068446999941,
+          5.387736408000023
+        ]
+      },
+      "properties": {
+        "name": "Yopougon Zone",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 25,
+        "cluster_name": "Abidjan",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.154336823999927,
+          5.409625873000039
+        ]
+      },
+      "properties": {
+        "name": "PK24 Zone",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 25,
+        "cluster_name": "Abidjan",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.023544856362543,
+          5.252826143961068
+        ]
+      },
+      "properties": {
+        "name": "Abidjan Port Enhancement Project",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 25,
+        "cluster_name": "Abidjan",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9964919069999496,
+          5.3481027730000505
+        ]
+      },
+      "properties": {
+        "name": "Abidjan Port-City-Region Interface (Roads & Truck Terminal)",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 25,
+        "cluster_name": "Abidjan",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.051656776215711,
+          5.365590092278308
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Abidjan Business City",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.008164879999981,
+          5.353571999000053
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Abidjan Medical City",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.430216318710307,
+          5.20455017130944
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Akwaba Park",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3077816399999733,
+          5.133043140000041
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Seaside Beach facilities for the general public for domestic and regional tourists",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.388886331989542,
+          5.20455384205935
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Seaside Beach facilities for the general public for domestic and regional tourists",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9815975389999494,
+          5.257128891000036
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Seaside Beach facilities for the general public for domestic and regional tourists",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7531336649999503,
+          5.199257296000042
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Seaside Beach facilities for the general public for domestic and regional tourists",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.089172412999972,
+          4.950508065000065
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Paradise between the sea and nature, luxury beach resorts, and eco-tourism",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "Cultural site",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.265003809999939,
+          6.816741759000024
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Paradise between the sea and nature, luxury beach resorts, and eco-tourism",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "Cultural site",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.622497549999935,
+          9.455887745000041
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Paradise between the sea and nature, luxury beach resorts, and eco-tourism",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "Cultural site",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.454058978999967,
+          5.871501207000051
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Paradise between the sea and nature, luxury beach resorts, and eco-tourism",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "Eco-tourism site",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.547147971999948,
+          7.408017277000056
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Paradise between the sea and nature, luxury beach resorts, and eco-tourism",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "Eco-tourism site",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9978061669999647,
+          9.269067335000045
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Paradise between the sea and nature, luxury beach resorts, and eco-tourism",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "Eco-tourism site",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.591071991999968,
+          7.091683208000063
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - Road to African treasures, eco-tourism circuits, cultural and natural sites",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9895694820434255,
+          5.333898721331183
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - The slave trail",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.854322086413958,
+          5.904532157288867
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - The slave trail",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.765951137397433,
+          5.9498747242420915
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - The slave trail",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.811957426744757,
+          5.781905351403861
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - The slave trail",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.025043511999968,
+          5.1353556840000465
+        ]
+      },
+      "properties": {
+        "name": "National Tourism Flagship (9 Projects) - The slave trail",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 26,
+        "cluster_name": "Tourism",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.760594525958519,
+          6.476634579132879
+        ]
+      },
+      "properties": {
+        "name": "Integration of Transport Systems (Lekki Penisula & National Highway)",
+        "category": "Infrastructure Densification (IDP)",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.666623784655481,
+          7.91717662571838
+        ]
+      },
+      "properties": {
+        "name": "Kogi Iron Limited",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 6,
+        "cluster_name": "Kogi",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2973509667881884,
+          7.98946270671716
+        ]
+      },
+      "properties": {
+        "name": "Upgrading of Cotonou-(Glo-Djigbé)-Parakou Railway",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 9,
+        "cluster_name": "Glo-Djibgbé",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5874894725249504,
+          9.311008803956883
+        ]
+      },
+      "properties": {
+        "name": "Parakou Dry Port",
+        "category": "Economic Anchor",
+        "sector": "Transport",
+        "cluster_id": 9,
+        "cluster_name": "Glo-Djibgbé",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.9984805777031287,
+          7.183095007076057
+        ]
+      },
+      "properties": {
+        "name": "Museum of the Epic of the Amazons and Kings of Dahomey",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 10,
+        "cluster_name": "Tourism",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4352080000000003,
+          6.346843000000001
+        ]
+      },
+      "properties": {
+        "name": "Floating Storage and Re-gasification Unit (FSRU)",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 11,
+        "cluster_name": "Oil and Gas",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.745775749179999,
+          4.888390004225579
+        ]
+      },
+      "properties": {
+        "name": "Takoradi Gas Tank Farms Expansion Project",
+        "category": "Infrastructure Densification (IDP)",
+        "sector": "Oil & Gas",
+        "cluster_id": 14,
+        "cluster_name": "Takoradi Oil and Gas",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.017340661857022713,
+          5.61496501675685
+        ]
+      },
+      "properties": {
+        "name": "Tema Container Terminal Expansion",
+        "category": "Infrastructure Densification (IDP)",
+        "sector": "Transport",
+        "cluster_id": 15,
+        "cluster_name": "Tema",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9937237819999605,
+          5.263415079000026
+        ]
+      },
+      "properties": {
+        "name": "SIR Abidjan Oil Refinery Expansion",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 22,
+        "cluster_name": "Oil and Gas",
+        "country": "Cote d'Ivoire",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3889481396108363,
+          6.341653838179241
+        ]
+      },
+      "properties": {
+        "name": "Mini-Refinery",
+        "category": "Economic Anchor",
+        "sector": "Oil & Gas",
+        "cluster_id": 11,
+        "cluster_name": "Oil and Gas",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.677747721863947,
+          4.715040739458014
+        ]
+      },
+      "properties": {
+        "name": "The Liberty Oil and Gas Free Zone (LOGFZ)",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 7,
+        "cluster_name": "Aluminum",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.916452610900439,
+          6.009479925616011
+        ]
+      },
+      "properties": {
+        "name": "Nigeria Automotive Cluster",
+        "category": "Economic Anchor",
+        "sector": "Automotive",
+        "cluster_id": 8,
+        "cluster_name": "Automotive",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.566474629470476,
+          7.782422249144702
+        ]
+      },
+      "properties": {
+        "name": "Nigeria Automotive Cluster",
+        "category": "Economic Anchor",
+        "sector": "Automotive",
+        "cluster_id": 8,
+        "cluster_name": "Automotive",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.522123096183563,
+          10.738527635544756
+        ]
+      },
+      "properties": {
+        "name": "Nigeria Automotive Cluster",
+        "category": "Economic Anchor",
+        "sector": "Automotive",
+        "cluster_id": 8,
+        "cluster_name": "Automotive",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6238240847483656,
+          6.50358250766092
+        ]
+      },
+      "properties": {
+        "name": "International Museum of Arts and Civilizations of Vodun",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 10,
+        "cluster_name": "Tourism",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.414074391182853,
+          6.501652875236978
+        ]
+      },
+      "properties": {
+        "name": "Ganvié",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 10,
+        "cluster_name": "Tourism",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.410190137598307,
+          6.3858614541111685
+        ]
+      },
+      "properties": {
+        "name": "Museum of Contemporary Arts",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 10,
+        "cluster_name": "Tourism",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.208208951201889,
+          6.370420608539871
+        ]
+      },
+      "properties": {
+        "name": "Beachfront zone redevelopment",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 10,
+        "cluster_name": "Tourism",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.088743190975981,
+          6.405814156627596
+        ]
+      },
+      "properties": {
+        "name": "International Museum of Memory and Slavery",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 10,
+        "cluster_name": "Tourism",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0475772016463134,
+          12.12927890113571
+        ]
+      },
+      "properties": {
+        "name": "W National Park",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 10,
+        "cluster_name": "Tourism",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.326289834249146,
+          11.340032299356041
+        ]
+      },
+      "properties": {
+        "name": "Pendjari",
+        "category": "Economic Anchor",
+        "sector": "Tourism",
+        "cluster_id": 10,
+        "cluster_name": "Tourism",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5655458222411242,
+          6.177373074845772
+        ]
+      },
+      "properties": {
+        "name": "Kyebi Mining Site",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 21,
+        "cluster_name": "Bauxite/Aluminim",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.902609615241642,
+          6.562472516608786
+        ]
+      },
+      "properties": {
+        "name": "Lekki Airport",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8204392999999977,
+          6.733590499999998
+        ]
+      },
+      "properties": {
+        "name": "Upgrading of Itoikin to Ijebu Ode Expressway",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.982881899999999,
+          6.688506499999999
+        ]
+      },
+      "properties": {
+        "name": "Upgrading of Epe road to Ijebu Ode Expressway",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.9628783000000003,
+          6.619521
+        ]
+      },
+      "properties": {
+        "name": "Upgrading of Expansion of Oke-Oso / Itoikin Road to Araga - Poka Road",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.888444431718412,
+          6.443061556611199
+        ]
+      },
+      "properties": {
+        "name": "Construction of the Coastal Road from Eleko Junction to LFZ - 23km",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.0263037057216025,
+          6.584907331557519
+        ]
+      },
+      "properties": {
+        "name": "New 50km 7th Axial Road",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.367272100000003,
+          6.571109899999996
+        ]
+      },
+      "properties": {
+        "name": "Rail Link from Lekki Deep-Sea Port to Ijebu-Ode",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8558015865080615,
+          5.824351089404868
+        ]
+      },
+      "properties": {
+        "name": "Opon Mansi Mine Development",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 20,
+        "cluster_name": "Iron",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.030433241867836996,
+          5.661117559189382
+        ]
+      },
+      "properties": {
+        "name": "Iron Ore Processing Plant",
+        "category": "Economic Anchor",
+        "sector": "Mining",
+        "cluster_id": 20,
+        "cluster_name": "Iron",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1835455999999992,
+          5.745351
+        ]
+      },
+      "properties": {
+        "name": "Afienya SEZ",
+        "category": "Economic Anchor",
+        "sector": "SEZ",
+        "cluster_id": 15,
+        "cluster_name": "Tema",
+        "country": "Ghana",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.56309957472262,
+          6.522430816916453
+        ]
+      },
+      "properties": {
+        "name": "4th Mainline Bridge",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.384431800000001,
+          6.349663499999999
+        ]
+      },
+      "properties": {
+        "name": "Port of Cotonou Upgrades",
+        "category": "Economic Anchor",
+        "sector": "Transport",
+        "cluster_id": 9,
+        "cluster_name": "Glo-Djibgbé",
+        "country": "Benin",
+        "note": "",
+        "geometry_intent": "Point",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.653775801350531,
+          6.4689230820931245
+        ]
+      },
+      "properties": {
+        "name": "Expansion of Lekki-Epe Expressway from Ajah to Eleko Junction",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.712548281877931,
+          6.470943524540652
+        ]
+      },
+      "properties": {
+        "name": "Dualisation of Lekki-Epe Road from Ibeju-Agbe to T-Junction",
+        "category": "Strategic Infrastructure",
+        "sector": "Transport",
+        "cluster_id": 2,
+        "cluster_name": "Lekki",
+        "country": "Nigeria",
+        "note": "",
+        "geometry_intent": "Line",
+        "fatal_flaw": false
+      }
+    }
+  ]
+}

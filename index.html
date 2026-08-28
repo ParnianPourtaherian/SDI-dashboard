@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corridor Map — Abidjan-Lagos Corridor Dashboard</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+  body{margin:0;}
+  .map-page{position:relative;}
+</style>
+</head>
+<body>
+
+<div class="topnav">
+  <a class="brand" href="index.html">
+    <span class="dotmark"><span></span><span></span><span></span></span>
+    Abidjan–Lagos Corridor
+  </a>
+  <nav>
+    <a href="index.html" class="active">Interactive Map</a>
+    <a href="regional.html">Regional Maps</a>
+    <a href="country.html?c=cote-divoire">Côte d'Ivoire</a>
+    <a href="country.html?c=ghana">Ghana</a>
+    <a href="country.html?c=togo">Togo</a>
+    <a href="country.html?c=benin">Benin</a>
+    <a href="country.html?c=nigeria">Nigeria</a>
+  </nav>
+</div>
+
+<div class="map-page">
+  <div id="map"></div>
+
+  <div class="control-panel">
+    <h4>Filter clusters</h4>
+    <label for="filterCountry">Country</label>
+    <select id="filterCountry">
+      <option value="all">All countries</option>
+      <option value="Cote d'Ivoire">Côte d'Ivoire</option>
+      <option value="Ghana">Ghana</option>
+      <option value="Togo">Togo</option>
+      <option value="Benin">Benin</option>
+      <option value="Nigeria">Nigeria</option>
+    </select>
+
+    <label for="filterCategory">Dominant Category</label>
+    <select id="filterCategory">
+      <option value="all">All categories</option>
+      <option value="Economic Anchor">Economic Anchor</option>
+      <option value="Strategic Infrastructure">Strategic Infrastructure</option>
+      <option value="Infrastructure Densification (IDP)">Infrastructure Densification (IDP)</option>
+    </select>
+
+    <label for="filterSector">Dominant Sector</label>
+    <select id="filterSector">
+      <option value="all">All sectors</option>
+      <option value="Automotive">Automotive</option>
+      <option value="Fertilizer">Fertilizer</option>
+      <option value="ICT">ICT</option>
+      <option value="Mining">Mining</option>
+      <option value="Oil & Gas">Oil &amp; Gas</option>
+      <option value="Power">Power</option>
+      <option value="SEZ">SEZ</option>
+      <option value="Tourism">Tourism</option>
+      <option value="Transport">Transport</option>
+    </select>
+
+    <div class="country-btns" id="zoomButtons"></div>
+    <span class="reset-link" id="resetView">↺ Reset map view</span>
+    <p style="font-size:11px;color:var(--ink-soft);margin:10px 0 0;line-height:1.4;">
+      Category/sector filters match each cluster's <em>dominant</em> project type — clusters are mixed, so a cluster may still contain other types not shown by name.
+    </p>
+  </div>
+
+  <div class="legend-panel">
+    <h4>Number of projects</h4>
+    <div class="legend-row"><div style="width:20px;height:22px;border-radius:50%;background:#D4A017;flex-shrink:0;"></div> &gt; 10</div>
+    <div class="legend-row"><div style="width:14px;height:14px;border-radius:50%;background:#D4A017;flex-shrink:0;"></div> 3</div>
+    <div class="legend-row"><div style="width:8px;height:8px;border-radius:50%;background:#D4A017;flex-shrink:0;"></div> 1</div>
+    <div class="legend-row"><div style="width:16px;height:16px;border-radius:50%;background:#C0392B;border:2px solid #7B241C;flex-shrink:0;"></div> Fatal flaw</div>
+    <hr style="border:none;border-top:1px solid var(--line);margin:9px 0;">
+    <div class="legend-row"><div style="width:20px;height:4px;background:#1B5E20;border-radius:2px;"></div> Abidjan–Lagos Highway</div>
+    <div class="legend-row"><div style="width:20px;height:12px;border:1.5px dashed #9C8F73;border-radius:2px;"></div> Expanded catchment area</div>
+    <p style="font-size:10.5px;color:var(--ink-soft);margin:9px 0 0;line-height:1.4;">Project locations shown are approximate, not exact.</p>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  // ---------- Base map ----------
+  const map = L.map('map', { zoomControl: false }).setView([6.8, -1.5], 6);
+  L.control.zoom({ position: 'topright' }).addTo(map);
+
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    maxZoom: 19
+  }).addTo(map);
+
+  // ---------- Static reference layers: catchment area + highway ----------
+  // Kept below the projects/cluster layer via reorderLayers(), called once each layer is ready.
+  let catchmentLayer = null;
+  let corridorLayer = null;
+
+  function reorderLayers(){
+    if (corridorLayer) corridorLayer.bringToBack();
+    if (catchmentLayer) catchmentLayer.bringToBack(); // called last so catchment sits at the very bottom
+  }
+
+  fetch('assets/catchment.geojson')
+    .then(r => r.ok ? r.json() : Promise.reject(new Error(`Server responded ${r.status}`)))
+    .then(data => {
+      catchmentLayer = L.geoJSON(data, {
+        style: { color: '#9C8F73', weight: 1.5, dashArray: '6,5', fill: true, fillColor: '#9C8F73', fillOpacity: 0.06 }
+      }).addTo(map);
+      reorderLayers();
+    })
+    .catch(err => console.error('Failed to load assets/catchment.geojson:', err));
+
+  fetch('assets/corridor.geojson')
+    .then(r => r.ok ? r.json() : Promise.reject(new Error(`Server responded ${r.status}`)))
+    .then(data => {
+      corridorLayer = L.geoJSON(data, {
+        style: { color: '#1B5E20', weight: 4, opacity: 0.9 }
+      }).addTo(map);
+      reorderLayers();
+    })
+    .catch(err => console.error('Failed to load assets/corridor.geojson:', err));
+
+  const DEFAULT_VIEW = { center: [6.8, -1.5], zoom: 6 };
+
+  // Rough zoom targets per country (swap in exact bounding boxes from your GIS data later)
+  const COUNTRY_VIEWS = {
+    "Cote d'Ivoire": { center: [6.5, -5.5], zoom: 7 },
+    "Ghana":         { center: [7.0, -1.2], zoom: 7 },
+    "Togo":          { center: [8.0, 1.1],  zoom: 8 },
+    "Benin":         { center: [8.5, 2.3],  zoom: 7 },
+    "Nigeria":       { center: [7.5, 4.5],  zoom: 6 }
+  };
+
+  const UNIFORM_COLOR = "#D4A017"; // mustard yellow — clusters are no longer color-coded by category
+
+  function radiusFor(n){
+    if (n > 10) return 16;
+    if (n >= 3) return 10;
+    return 6;
+  }
+
+  let allLayers = []; // {layer, props}
+  let clusterLayerGroup = L.layerGroup().addTo(map);
+
+  function showLoadError(message){
+    const el = document.createElement('div');
+    el.style.cssText = 'position:absolute;top:14px;right:14px;z-index:900;background:#FBE9E4;color:#B84B20;border:1px solid #E2622D;border-radius:8px;padding:10px 14px;font-family:Inter,sans-serif;font-size:12.5px;max-width:320px;box-shadow:0 4px 14px rgba(0,0,0,0.15);';
+    el.innerHTML = `<strong>Couldn't load cluster data.</strong><br>${message}<br><span style="font-size:11px;opacity:0.85;">Open your browser's DevTools (F12) → Console tab for details.</span>`;
+    document.querySelector('.map-page').appendChild(el);
+  }
+
+  fetch('assets/clusters.geojson')
+    .then(r => {
+      if (!r.ok) throw new Error(`Server responded ${r.status} for assets/clusters.geojson`);
+      return r.json();
+    })
+    .then(data => {
+      data.features.forEach(f => {
+        const p = f.properties;
+        const [lng, lat] = f.geometry.coordinates;
+        const color = p.fatal_flaw ? '#C0392B' : UNIFORM_COLOR;
+        const marker = L.circleMarker([lat, lng], {
+          radius: radiusFor(p.num_projects),
+          fillColor: color,
+          color: p.fatal_flaw ? '#7B241C' : '#16233C',
+          weight: p.fatal_flaw ? 2 : 1,
+          fillOpacity: 0.85
+        });
+
+        const flawTag = p.fatal_flaw ? '<span class="p-flaw">⚠ Fatal flaw</span><br>' : '';
+        marker.bindTooltip(`
+          <div class="popup-card">
+            ${flawTag}
+            <div class="p-title">${p.name}</div>
+            <div class="p-meta">${p.country} · ${p.category} · ${p.sector} · ${p.num_projects} project${p.num_projects===1?'':'s'}</div>
+            <div class="p-summary">${p.summary}</div>
+          </div>
+        `, { direction: 'top', offset: [0, -6], sticky: true, className: 'popup-card-tooltip' });
+
+        marker.on('click', () => { window.location.href = p.pim_link; });
+        marker.on('mouseover', function(){ this.setStyle({ weight: 2.5 }); });
+        marker.on('mouseout', function(){ this.setStyle({ weight: p.fatal_flaw ? 2 : 1 }); });
+
+        marker.addTo(clusterLayerGroup);
+        allLayers.push({ layer: marker, props: p });
+      });
+
+      buildZoomButtons();
+      applyFilters();
+      reorderLayers();
+    })
+    .catch(err => {
+      console.error('Failed to load assets/clusters.geojson:', err);
+      showLoadError(err.message);
+    });
+
+
+  function buildZoomButtons(){
+    const container = document.getElementById('zoomButtons');
+    Object.keys(COUNTRY_VIEWS).forEach(country => {
+      const btn = document.createElement('button');
+      btn.textContent = country;
+      btn.onclick = () => {
+        const v = COUNTRY_VIEWS[country];
+        map.flyTo(v.center, v.zoom);
+      };
+      container.appendChild(btn);
+    });
+  }
+
+  function applyFilters(){
+    const country = document.getElementById('filterCountry').value;
+    const category = document.getElementById('filterCategory').value;
+    const sector = document.getElementById('filterSector').value;
+
+    allLayers.forEach(({layer, props}) => {
+      const matchCountry = (country === 'all' || props.country === country);
+      const matchCategory = (category === 'all' || props.category === category);
+      const matchSector = (sector === 'all' || props.sector === sector);
+      const show = matchCountry && matchCategory && matchSector;
+      if (show) {
+        if (!clusterLayerGroup.hasLayer(layer)) clusterLayerGroup.addLayer(layer);
+      } else {
+        if (clusterLayerGroup.hasLayer(layer)) clusterLayerGroup.removeLayer(layer);
+      }
+    });
+  }
+
+  document.getElementById('filterCountry').addEventListener('change', applyFilters);
+  document.getElementById('filterCategory').addEventListener('change', applyFilters);
+  document.getElementById('filterSector').addEventListener('change', applyFilters);
+  document.getElementById('resetView').addEventListener('click', () => {
+    map.flyTo(DEFAULT_VIEW.center, DEFAULT_VIEW.zoom);
+    document.getElementById('filterCountry').value = 'all';
+    document.getElementById('filterCategory').value = 'all';
+    document.getElementById('filterSector').value = 'all';
+    applyFilters();
+  });
+</script>
+
+</body>
+</html>

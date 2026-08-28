@@ -1,0 +1,47 @@
+{
+  "cote-divoire": {
+    "name": "Côte d'Ivoire",
+    "intro": "How Côte d'Ivoire fits into the Abidjan–Lagos Corridor: population and production patterns, transport and land-use context, and the project clusters driving investment along the route.",
+    "demography": "09 Cote d'Ivoire demography",
+    "production": "10 Cote d'Ivoire production",
+    "dryports": "21 Cote d'Ivoire ports",
+    "landcover_full": "69 Cote d'Ivoire land cover",
+    "landcover_zoom": "69 Cote d'Ivoire land cover - Zoomed-in"
+  },
+  "ghana": {
+    "name": "Ghana",
+    "intro": "How Ghana fits into the Abidjan–Lagos Corridor: population and production patterns, transport and land-use context, and the project clusters driving investment along the route.",
+    "demography": "05 Ghana demography",
+    "production": "06 Ghana production",
+    "dryports": "19 Ghana ports",
+    "landcover_full": "67 Ghana land cover - v2",
+    "landcover_zoom": "67 Ghana land cover - Zoomed-in"
+  },
+  "togo": {
+    "name": "Togo",
+    "intro": "How Togo fits into the Abidjan–Lagos Corridor: population and production patterns, transport and land-use context, and the project clusters driving investment along the route.",
+    "demography": "07 Togo demography",
+    "production": "08 Togo production",
+    "dryports": "20 Togo ports",
+    "landcover_full": "68 Togo land cover",
+    "landcover_zoom": "68 Togo land cover - Zoomed-in"
+  },
+  "benin": {
+    "name": "Benin",
+    "intro": "How Benin fits into the Abidjan–Lagos Corridor: population and production patterns, transport and land-use context, and the project clusters driving investment along the route.",
+    "demography": "11 Benin demography",
+    "production": "12 Benin production",
+    "dryports": "22 Benin ports",
+    "landcover_full": "70 Benin land cover",
+    "landcover_zoom": "70 Benin land cover - Zoomed-in"
+  },
+  "nigeria": {
+    "name": "Nigeria",
+    "intro": "How Nigeria fits into the Abidjan–Lagos Corridor: population and production patterns, transport and land-use context, and the project clusters driving investment along the route.",
+    "demography": "03 Nigeria demography",
+    "production": "04 Nigeria production",
+    "dryports": "18 Nigeria ports",
+    "landcover_full": "66 Nigeria land cover - v2",
+    "landcover_zoom": "66 Nigeria land cover - Zoomed-in"
+  }
+}

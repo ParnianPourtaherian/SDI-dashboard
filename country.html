@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Country Maps — Abidjan-Lagos Corridor Dashboard</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="topnav">
+  <a class="brand" href="index.html">
+    <span class="dotmark"><span></span><span></span><span></span></span>
+    Abidjan–Lagos Corridor
+  </a>
+  <nav id="navLinks">
+    <a href="index.html">Interactive Map</a>
+    <a href="regional.html">Regional Maps</a>
+    <a href="country.html?c=cote-divoire" data-c="cote-divoire">Côte d'Ivoire</a>
+    <a href="country.html?c=ghana" data-c="ghana">Ghana</a>
+    <a href="country.html?c=togo" data-c="togo">Togo</a>
+    <a href="country.html?c=benin" data-c="benin">Benin</a>
+    <a href="country.html?c=nigeria" data-c="nigeria">Nigeria</a>
+  </nav>
+</div>
+
+<div class="pagehead">
+  <div class="section-eyebrow"><span class="dotrow small"><span></span><span></span><span></span></span> Country profile</div>
+  <h1 id="countryTitle">Loading…</h1>
+  <p id="countryIntro"></p>
+</div>
+
+<div class="wrap">
+  <a class="back-link" href="index.html">← Back to interactive map</a>
+
+  <h3>Country Snapshot</h3>
+  <div class="grid" id="countryMapsGrid"></div>
+
+  <h3 style="margin-top:34px;">Explore Cluster Project Data</h3>
+  <p style="font-size:12.5px;color:var(--ink-soft);margin-top:-6px;">Click a cluster's PIM link for real project locations, categories, and sectors. Locations shown are approximate, not exact.</p>
+  <div class="grid" id="clustersGrid"></div>
+</div>
+
+<script src="assets/lightbox.js"></script>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const countryKey = params.get('c') || 'cote-divoire';
+
+  document.querySelectorAll('#navLinks a[data-c]').forEach(a => {
+    if (a.dataset.c === countryKey) a.classList.add('active');
+  });
+
+  const countryNameMap = {
+    "cote-divoire": "Cote d'Ivoire",
+    "ghana": "Ghana",
+    "togo": "Togo",
+    "benin": "Benin",
+    "nigeria": "Nigeria"
+  };
+
+  function imgCard(filename, folder, title, subtitle) {
+    if (!filename) return '';
+    const path = `${folder}/${encodeURIComponent(filename)}.png`;
+    const sub = subtitle ? `<p>${subtitle}</p>` : '';
+    return `
+      <div class="card">
+        <div class="thumb">
+          <img src="${path}" alt="${title}" onerror="this.parentElement.innerHTML='<em>Missing: ${path}</em>'">
+        </div>
+        <div class="body"><h3>${title}</h3>${sub}</div>
+      </div>
+    `;
+  }
+
+  fetch('assets/countries.json')
+    .then(r => r.ok ? r.json() : Promise.reject(new Error(`Server responded ${r.status}`)))
+    .then(config => {
+      const c = config[countryKey];
+      if (!c) return;
+      document.title = c.name + ' — Country Maps';
+      document.getElementById('countryTitle').textContent = c.name;
+      document.getElementById('countryIntro').textContent = c.intro;
+
+      document.getElementById('countryMapsGrid').innerHTML = [
+        imgCard(c.demography, 'assets/countries', 'Demography'),
+        imgCard(c.production, 'assets/countries', 'Production Areas'),
+        imgCard(c.dryports, 'assets/countries', 'Dry Ports'),
+        imgCard(c.landcover_full, 'assets/countries', 'Land Cover — Full Country'),
+        imgCard(c.landcover_zoom, 'assets/countries', 'Land Cover — Zoomed to Catchment Area')
+      ].join('');
+
+      if (window.rebindLightboxImages) rebindLightboxImages();
+    })
+    .catch(err => {
+      console.error('Failed to load assets/countries.json:', err);
+      document.getElementById('countryIntro').textContent = `Couldn't load page content — ${err.message}. Check DevTools (F12) → Console.`;
+    });
+
+  // ---------- Explore Cluster Project Data (interactive links, static map as thumbnail) ----------
+  Promise.all([
+    fetch('assets/clusters.geojson').then(r => r.ok ? r.json() : Promise.reject(new Error(`Server responded ${r.status} for clusters.geojson`))),
+    fetch('assets/cluster_maps.json').then(r => r.ok ? r.json() : Promise.reject(new Error(`Server responded ${r.status} for cluster_maps.json`)))
+  ])
+    .then(([data, clusterMaps]) => {
+      const countryFull = countryNameMap[countryKey];
+      const clusters = data.features.filter(f => f.properties.country === countryFull);
+      const grid = document.getElementById('clustersGrid');
+      if (clusters.length === 0) {
+        grid.innerHTML = '<p style="color:var(--ink-soft);">No clusters found for this country yet.</p>';
+        return;
+      }
+      grid.innerHTML = clusters.map(f => {
+        const p = f.properties;
+        const filename = clusterMaps.files[String(p.id)];
+        const path = filename ? `assets/countries/clusters/${encodeURIComponent(filename)}.png` : '';
+        const thumb = filename
+          ? `<img src="${path}" alt="${p.name}" onerror="this.parentElement.innerHTML='<em>Missing: ${path}</em>'">`
+          : `${p.name}`;
+        const flawBadge = p.fatal_flaw ? `<span class="p-flaw">⚠ Fatal flaw</span>` : '';
+        return `
+          <div class="card">
+            <div class="thumb">${thumb}</div>
+            <div class="body">
+              ${flawBadge}
+              <h3>${p.name}</h3>
+              <p>${p.category} · ${p.sector} · ${p.num_projects} project${p.num_projects===1?'':'s'}</p>
+              <p style="margin-top:8px;"><a href="cluster.html?id=${p.id}">View PIM →</a></p>
+            </div>
+          </div>
+        `;
+      }).join('');
+      if (window.rebindLightboxImages) rebindLightboxImages();
+    })
+    .catch(err => {
+      console.error('Failed to load cluster data:', err);
+      document.getElementById('clustersGrid').innerHTML = `<p style="color:var(--coral);">Couldn't load cluster data — ${err.message}. Check DevTools (F12) → Console.</p>`;
+    });
+</script>
+</body>
+</html>
